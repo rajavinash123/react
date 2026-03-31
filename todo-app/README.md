@@ -1,16 +1,27 @@
-# React + Vite
+# 📌 React Learning & Todo Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 🚀 About
+This project is part of my React learning journey.  
+I am learning React concepts and building small projects to understand them practically.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 📚 Concepts I Learned
 
-## React Compiler
+### 🔹 1. State Management
+- useState hook ka use karke data manage karna
+- Component re-render ka concept
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 🔹 2. Form Handling
+- Input field se data lena
+- onChange aur onSubmit events handle karna
+- Controlled components ka use
 
-## Expanding the ESLint configuration
+### 🔹 3. Spread Operator
+- Array ko copy aur update karna without mutating original data
+```js
+setTodos([...todos, newTodo])
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+youtube resource
+https://youtube.com/playlist?list=PL0b6OzIxLPbzGtrDFaF6uoC33cPNHDmeV&si=KFgL1rr19TaRDaWh
